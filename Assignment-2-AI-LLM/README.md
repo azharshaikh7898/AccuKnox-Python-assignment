@@ -1,6 +1,6 @@
 # Assignment 2 -- AI and Large Language Models
 
-**Candidate:** Mohd Azhar Shaikh\
+**Candidate:** Mohd Azhar Shaikh
 
 
 
