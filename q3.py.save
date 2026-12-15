@@ -1,0 +1,58 @@
+
+import csv
+import sqlite3
+import re
+
+CSV_FILE = "users.csv"
+DB_FILE = "users.db"
+
+
+def create_database():
+    """Create database and users table."""
+
+    with sqlite3.connect(DB_FILE) as conn:
+        conn.execute("""
+            CREATE TABLE IF NOT EXISTS users (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                name TEXT NOT NULL,
+                email TEXT NOT NULL UNIQUE
+            )
+        """)
+
+    print("Database initialized successfully.")
+
+
+def validate_user(name, email):
+    """Validate user information."""
+
+    if not name or not email:
+        return False
+
+    email_pattern = r"^[^@\s]+@[^@\s]+\.[^@\s]+$"
+
+    return bool(re.match(email_pattern, email))
+
+
+def import_csv_data():
+    """Read CSV and insert valid users into SQLite."""
+
+    inserted = 0
+    skipped = 0
+
+    try:
+        with open(CSV_FILE, mode="r", newline="", encoding="utf-8") as file:
+
+            reader = csv.DictReader(file)
+
+            if not reader.fieldnames or not {"name", "email"}.issubset(
+                set(reader.fieldnames)
+            ):
+                raise ValueError("CSV must contain name and email columns.")
+
+            with sqlite3.connect(DB_FILE) as conn:
+
+                for row in reader:
+                    name = (row.get("name") or "").strip()
+                    email = (row.get("email") or "").strip().lower()
+
+     
