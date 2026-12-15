@@ -3,9 +3,6 @@
 **Candidate:** Mohd Azhar Shaikh\
 **Assignment:** AccuKnox AI Security Engineer -- Assignment 2
 
-This folder contains written responses covering AI/ML/Deep Learning/LLM
-proficiency, the architecture of an LLM-powered chatbot, and research
-into vector databases.
 
 ------------------------------------------------------------------------
 
