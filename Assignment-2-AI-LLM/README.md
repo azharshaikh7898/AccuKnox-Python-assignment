@@ -120,16 +120,7 @@ context-aware and useful responses.
 
 ------------------------------------------------------------------------
 
-## Folder structure
-
-``` text
-Assignment-2-AI-LLM/
-└── README.md
-```
 
 ## Notes
 
 -   This folder contains the written answers for Assignment 2.
--   These responses describe concepts and a proposed implementation
-    approach; they do not represent a runnable chatbot application.
--   No API keys or credentials are required to read this document.
