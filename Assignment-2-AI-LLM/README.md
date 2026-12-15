@@ -1,7 +1,7 @@
 # Assignment 2 -- AI and Large Language Models
 
 **Candidate:** Mohd Azhar Shaikh\
-**Assignment:** AccuKnox AI Security Engineer -- Assignment 2
+
 
 
 ------------------------------------------------------------------------
