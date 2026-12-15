@@ -8,12 +8,12 @@
 
 ## Question 1: Rate your proficiency in AI, ML, Deep Learning, and LLMs
 
-  Domain             Proficiency
+
   ------------------ -------------
-  LLM      -          A
-  Deep Learning    -   B
-  AI       -           A
-  Machine Learning  -   B
+  LLM      -          A,
+  Deep Learning    -   B,
+  AI       -           A,
+  Machine Learning  -   B,
 
 ### Explanation
 
