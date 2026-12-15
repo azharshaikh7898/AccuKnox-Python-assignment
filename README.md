@@ -1,6 +1,3 @@
-cd ~/AccuKnox-Python-assignment
-
-cat > README.md <<'EOF'
 # AccuKnox – Python, Database, AI & LLM Assignments
 
 **Candidate:** Mohd Azhar Shaikh
@@ -67,4 +64,3 @@ Mohd Azhar Shaikh
 GitHub: https://github.com/azharshaikh7898
 
 LinkedIn: https://www.linkedin.com/in/azhar-shaikh-a2120924a/
-EOF
