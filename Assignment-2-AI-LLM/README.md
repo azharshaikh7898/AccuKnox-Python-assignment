@@ -10,10 +10,10 @@
 
   Domain             Proficiency
   ------------------ -------------
-  LLM                A
-  Deep Learning      B
-  AI                 A
-  Machine Learning   B
+  LLM      -          A
+  Deep Learning    -   B
+  AI       -           A
+  Machine Learning  -   B
 
 ### Explanation
 
