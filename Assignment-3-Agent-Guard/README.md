@@ -1,7 +1,7 @@
 # Assignment 3 – Agent-Guard
 
 **Candidate:** Mohd Azhar Shaikh  
-**Role:** AI Security Engineer
+
 
 ## Project Overview
 
