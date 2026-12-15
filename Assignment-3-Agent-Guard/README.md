@@ -12,7 +12,7 @@ The project explores multiple security layers, including agent execution,
 policy enforcement, data loss prevention (DLP), prompt injection detection,
 and security evaluation.
 
-**GitHub Repository:** [[PASTE AGENT-GUARD REPOSITORY LINK HERE](https://github.com/azharshaikh7898/Agent-Guard)]
+**GitHub Repository:** [(https://github.com/azharshaikh7898/Agent-Guard)]
 
 ## 1. Breadth Over Depth
 
