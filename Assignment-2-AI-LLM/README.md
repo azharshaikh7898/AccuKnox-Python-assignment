@@ -121,6 +121,3 @@ context-aware and useful responses.
 ------------------------------------------------------------------------
 
 
-## Notes
-
--   This folder contains the written answers for Assignment 2.
